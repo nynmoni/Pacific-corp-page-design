@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+
+.container{
+  margin: auto;
+ 
+}
+
+nav ul li a:hover{
+  color: #89D32A;
+}
+
+
+footer ul li a{
+  font-size: 16px;
+  font-weight: 400;
+  color: #676767;
+  line-height: 50px;
+}
+footer ul li a span{
+  font-size: 18px;
+  font-weight: 700;
+  color: #313131;
+}
+footer ul li a:hover{
+  font-size: 16px;
+  font-weight: 500;
+  color: #313131;
+}
